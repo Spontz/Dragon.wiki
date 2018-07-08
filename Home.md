@@ -1,11 +1,11 @@
 # Engine Usage keys:
 ## Control keys
-Exit Demo: ESC
-Take Screenshot: PRINTSCREEN
-Show time on console: RETURN
-Show time on screen: T (only works if the engine is in debug mode)
-Show FPS's on screen: U (only works if the engine is in debug mode)
-Show sound histogram on screen: I (only works if the engine is in debug mode)
+* Exit Demo : ESC
+* Take Screenshot: PRINTSCREEN
+* Show time on console: RETURN
+* Show time on screen: T (only works if the engine is in debug mode)
+* Show FPS's on screen: U (only works if the engine is in debug mode)
+* Show sound histogram on screen: I (only works if the engine is in debug mode)
 
 ## Playback control
 PLAY / PAUSE: F1

@@ -1,8 +1,8 @@
 Variables that can be used in Expression evaluator, for example:
 
 
-> string float width v1=fbo0Width;
-> string float height v1=fbo0Height;
+`string float width v1=fbo0Width;`
+`string float height v1=fbo0Height;`
 
 * t: Current Section runTime
 * tend: Current Section duration

@@ -1,11 +1,9 @@
-Variables that can be used in Expression evaluator, for example:
-
-
+Variables that can be used in Expression evaluator, for example:  
 `string float width v1=fbo0Width;`  
 `string float height v1=fbo0Height;`
 
 
-{{plainlist|
+**Variable list:  **
 * t: Current Section runTime
 * tend: Current Section duration
 * beat: Beat detected?
@@ -26,4 +24,3 @@ Variables that can be used in Expression evaluator, for example:
 * cam_angle_x: demoSystem.camera->angle.x
 * cam_angle_y: demoSystem.camera->angle.y
 * cam_angle_z: demoSystem.camera->angle.z
-}}

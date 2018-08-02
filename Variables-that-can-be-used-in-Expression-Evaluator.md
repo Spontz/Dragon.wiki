@@ -3,7 +3,7 @@ Variables that can be used in Expression evaluator, for example:
 `string float height v1=fbo0Height;`
 
 
-**Variable list:  **
+**Variable list:**  
 * t: Current Section runTime
 * tend: Current Section duration
 * beat: Beat detected?
